@@ -11,6 +11,9 @@ tags:
   - writing
   - deception
 ---
+# Pale, remote, faded shadow
+  
+<img src="../Assets/Header_Herons_EN2.png" alt="A flock of black origami herons over a white background, circling artlessly over the abyss.">
 
 | Pallida, remota, sbiadita ombra | Pale, remote, faded shadow  |
 | --- | --- |
