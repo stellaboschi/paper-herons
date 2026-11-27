@@ -15,6 +15,8 @@ tags:
   
 <img src="../Assets/Header_Herons_IT.png" alt="A flock of black origami herons over a white background, circling artlessly over the abyss.">
 
+---  
+  
 <table style="margin: 0 auto; max-width: 860px; border-collapse: collapse;">
   <thead>
     <tr>
@@ -29,7 +31,9 @@ tags:
     </tr>
   </tbody>
 </table>
- 
+
+---  
+  
 ### Spark & Ignition  
 * [*Christmas is a time for miracles (Edinburgh)*, Ian G Black, Facebook Reel + ﻿Aristhel · i'm lucky to have you](https://www.facebook.com/reel/2011037443190150)  
 * [*Caribbean Blue x Golden Brown x Love Story - Slowed & Reverb*, szxlie, You Tube](https://www.youtube.com/watch?v=s3tPssSS994)  
