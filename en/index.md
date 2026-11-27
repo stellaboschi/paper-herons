@@ -5,6 +5,9 @@
 
 # Paper Herons  
 
+### Poems
+* [Pale, remote, faded shadow](2026-11-26-pale-shadow.md)  
+
 ### Short Stories (in progress)
 * Neon Lights
 * Moon
