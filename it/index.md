@@ -5,6 +5,9 @@
 
 # Paper Herons | Aironi di carta
 
+### Poems
+* [Pallida, remota, sbiadita ombra](2026-11-26-pale-shadow.md)  
+
 ### Short Stories (in progress)
 * Luci al neon
 * Luna
