@@ -56,7 +56,7 @@ pale, remote, faded shadow.
 ---  
   
 ### Spark & Ignition  
-* [*Christmas is a time for miracles (Edinburgh)*, Ian G Black, Facebook Reel + ﻿Aristhel · i'm lucky to have you](https://www.facebook.com/reel/2011037443190150)  
+* [*Christmas is a time for miracles (Edinburgh)*, Ian G Black, Facebook Reel + ﻿Aristhel · *i'm lucky to have you*](https://www.facebook.com/reel/2011037443190150)  
 * [*Caribbean Blue x Golden Brown x Love Story - Slowed & Reverb*, szxlie, You Tube](https://www.youtube.com/watch?v=s3tPssSS994)  
 * [*Dracula - Caribbean Blue*, JokiKana, You Tube](https://www.youtube.com/watch?v=WGkaOMBaiEo)  
 * *Dracula: A Love Tale*, Luc Besson, 2025  
@@ -70,6 +70,11 @@ pale, remote, faded shadow.
 * *Caribbean Blue*, Shepherd Moons, Enya, 1991  
 * *Golden Brown*, La Folie, The Stranglers, 1981  
 * *Love Story*, Mini World, Indila, 2014  
+  
+### A few more things  
+* [*Caleb Landry Jones Interview: Dracula: A Love Tale by Luc Besson*, Collider Interviews, You Tube](https://www.youtube.com/watch?v=e7uOvBtzKaI)
+* [*Interview with Luc Besson on Dracula: A Love Tale*, Staci Layne Wilson, February 3, 2026, Red River Horror](https://www.redriverhorror.com/2026/02/03/interview-with-luc-besson-on-dracula-a-love-tale/)
+* [*Dracula - Mix*, Stella Boschi, You Tube](https://youtube.com/playlist?list=PLCAh-IEM3mvU&si=wOLgxP987hnRPOrt)
   
 ---
 
