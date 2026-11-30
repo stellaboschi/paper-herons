@@ -35,7 +35,7 @@
   
 ### Note on authorship and translation
 All original Italian texts and the narrative soul of the Aironi di carta | Paper Herons project belong exclusively to the author. The English adaptation is the result of a human-machine collaborative process utilizing Google's artificial intelligence technologies, Gemini.  
-For more on the technical ecosystem and collaborative framework across all projects, visit the [main hub](https://stellaboschi.io/).
+For more on the technical ecosystem and collaborative framework across all projects, see [the full authorship note](https://stellaboschi.io/#note-on-collaboration--authorship).
   
 ---
 
