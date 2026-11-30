@@ -30,7 +30,12 @@
  
 ### About | Why Paper Herons?
 * [*Like a paper heron* or rather a NON-review](2026-04-26-like-a-paper-heron.md)  
-
+  
+---
+  
+### Note on authorship and translation
+All original Italian texts and the narrative soul of the Aironi di carta | Paper Herons project belong exclusively to the author. The English adaptation is the result of a human-machine collaborative process utilizing Google's artificial intelligence technologies, Gemini.  
+  
 ---
 
 [← Return to Paper Herons' Home](https://stellaboschi.github.io/paper-herons/)  
