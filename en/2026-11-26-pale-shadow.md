@@ -80,7 +80,7 @@ pale, remote, faded shadow.
   
 ---
   
-*Translated/adapted in collaboration with Gemini — [see the authorship note for details](https://stellaboschi.io/#note-on-collaboration--authorship).*   
+*Translated and adapted into English in collaboration with Gemini — [see the authorship note for details](https://stellaboschi.io/#note-on-collaboration--authorship).*  
   
 ---
 
