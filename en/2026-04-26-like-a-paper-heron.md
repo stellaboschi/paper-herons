@@ -80,11 +80,13 @@ Stella B.
   
 ---
   
-### Author's note & translation
-All original Italian texts and the narrative soul of the Aironi di carta | Paper Herons project belong exclusively to the author. The English adaptation is the result of a human-machine collaborative process utilizing Google's artificial intelligence technologies, Gemini.  
-For the broader context on authorship and collaboration across all projects, see [the full authorship note](https://stellaboschi.io/#note-on-collaboration--authorship).  
-  
+### Author's note
+    
 As for the painted veil: in this context, my interpretation of "lifting that veil" disregards Shelley’s warning, instead claiming the ruthless and necessary act of looking beneath the surface to discover that, beyond the abyss, lies the living magma of our authenticity and our pain. At other times, I might disagree with myself.  
+
+---
+  
+*Translated/adapted in collaboration with Gemini — [see the authorship note for details](https://stellaboschi.io/#note-on-collaboration--authorship).*  
 
 ---
 
