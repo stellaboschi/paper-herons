@@ -86,7 +86,7 @@ As for the painted veil: in this context, my interpretation of "lifting that vei
 
 ---
   
-*Translated/adapted in collaboration with Gemini — [see the authorship note for details](https://stellaboschi.io/#note-on-collaboration--authorship).*  
+*Translated and adapted into English in collaboration with Gemini — [see the authorship note for details](https://stellaboschi.io/#note-on-collaboration--authorship).* 
 
 ---
 
