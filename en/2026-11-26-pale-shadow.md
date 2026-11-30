@@ -69,7 +69,13 @@ pale, remote, faded shadow.
 * Confessions of a Mask, Yukio Mishima, 1949  
 * *Caribbean Blue*, Shepherd Moons, Enya, 1991  
 * *Golden Brown*, La Folie, The Stranglers, 1981  
-* *Love Story*, Mini World, Indila, 2014  
+* *Love Story*, Mini World, Indila, 2014
+  
+---
+  
+*Translated/adapted in collaboration with Gemini — [see the authorship note on the main hub](https://stellaboschi.io/).*  
+  
+---
   
 ### A few more things  
 * [*Caleb Landry Jones Interview: Dracula: A Love Tale by Luc Besson*, Collider Interviews, You Tube](https://www.youtube.com/watch?v=e7uOvBtzKaI)
