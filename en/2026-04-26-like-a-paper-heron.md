@@ -77,13 +77,9 @@ Stella B.
 * *The Painted Veil* (film), John Curran, 2006
 * *The Painted Veil* (novel), W. Somerset Maugham, 1925
 * *Lift not the painted veil* (sonnet), Percy Bysshe Shelley, 1824
-
----
-  
-*Translated/adapted in collaboration with Gemini — [see the authorship note on the main hub](https://stellaboschi.io/).*  
   
 ---
- 
+  
 ### Note on authorship and translation
 All original Italian texts and the narrative soul of the Aironi di carta | Paper Herons project belong exclusively to the author. The English adaptation is the result of a human-machine collaborative process utilizing Google's artificial intelligence technologies, Gemini.  
 
