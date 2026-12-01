@@ -56,6 +56,10 @@ tags:
 * [*Dracula - Mix*, Stella Boschi, You Tube](https://youtube.com/playlist?list=PLCAh-IEM3mvU&si=wOLgxP987hnRPOrt)
   
 ---
+  
+*Translated and adapted into English in collaboration with Gemini — [see the authorship note for details](https://stellaboschi.io/#note-on-collaboration--authorship).*  
+
+---
 
 [← Return to Paper Herons' Home - IT](index.md)  
 
