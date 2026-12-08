@@ -18,7 +18,7 @@ tags:
 
 ## Waiting for nothing
 
-I breathe slowly on the edge of the road<br>as the pickup glides along the lane.<br>Time and again, it passes back and forth,<br>and now and then stops only when it must.<br>Then it restarts with a sudden jerk,<br>automatic clockwork in blind haste.<br><br>Every dawn to witness the scene,<br>without missing a single run.<br>The same little truck<br>shedding pieces from its bed,<br>a slight new jolt<br>in a coat that is always too light.<br><br>At times on the brink<br>of our silent tryst,<br>I remember the salt clamor<br>of the kids we once were,<br>deep in emerald swells,<br>foaming with anger and life.<br><br>But now that the house is up for sale<br>and I don't know where to go,<br>I will still rise at dawn<br>to return to the edge,<br>just keeping my head down<br>waiting for nothing.  
+I breathe slowly on the edge of the road<br>as the pickup glides along the lane.<br>Time and again, it passes back and forth,<br>and now and then stops only when it must.<br>Then it restarts with a sudden jerk,<br>automatic clockwork in blind haste.<br><br>Every dawn to witness the scene,<br>without missing a single run.<br>The same little truck<br>shedding pieces from its bed,<br>a slight new jolt<br>in a coat that is always too light.<br><br>At times on the brink<br>of our silent tryst,<br>I remember the salt clamor<br>of the kids we once were,<br>deep in emerald swells,<br>alive and foaming with rage.<br><br>But now that the house is up for sale<br>and I don't know where to go,<br>I will still rise at dawn<br>to return to the edge,<br>just keeping my head down<br>waiting for nothing.  
 
 ---  
   
