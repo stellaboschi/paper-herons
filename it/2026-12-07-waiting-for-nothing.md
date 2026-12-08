@@ -11,7 +11,7 @@ tags:
   - clockwork
   - emerald
 ---
-# Tindhólmur Road
+# Tindhólmur Road | Waiting for nothing
   
 <img src="../Assets/Gemini_Tindholmur_Faroe.jpg" alt="Stylized black-and-white ink illustration of Tindhólmur island in the Faroe Islands, with its vertical cliff edge above the sea and paper heron silhouettes flying over it.">
 
