@@ -6,6 +6,7 @@
 # Paper Herons  
 
 ### Poems
+* [Waiting for nothing](2026-12-07-waiting-for-nothing.md)
 * [Pale, remote, faded shadow](2026-11-26-pale-shadow.md)  
 
 ### Short Stories (in progress)
