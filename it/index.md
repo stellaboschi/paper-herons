@@ -6,7 +6,8 @@
 # Paper Herons | Aironi di carta
 
 ### Poems
-* [Pallida, remota, sbiadita ombra](2026-11-26-pale-shadow.md)  
+* [Pallida, remota, sbiadita ombra](2026-11-26-pale-shadow.md)
+* [Aspettando il nulla](2026-12-07-waiting-for-nothing.md)
 
 ### Short Stories (in progress)
 * Luci al neon
