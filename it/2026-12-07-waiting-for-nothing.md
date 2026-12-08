@@ -1,5 +1,5 @@
 ---
-title: 'Waiting for nothing or Tindhólmur Road'
+title: 'Walk the edge or Tindhólmur Road'
 subtitle: 'Automatic runs at dawn along the cliff edge of departure'
 date: 2026-12-07
 project: 'Paper Herons'
@@ -11,7 +11,7 @@ tags:
   - clockwork
   - emerald
 ---
-# Tindhólmur Road | Waiting for nothing
+# Tindhólmur Road | Walk the edge
   
 <img src="../Assets/Gemini_Tindholmur_Faroe.jpg" alt="Stylized black-and-white ink illustration of Tindhólmur island in the Faroe Islands, with its vertical cliff edge above the sea and paper heron silhouettes flying over it.">
 
@@ -21,7 +21,7 @@ tags:
   <thead>
     <tr>
       <th>Tindhólmur Road</th>
-      <th>Waiting for nothing</th>
+      <th>Walk the edge</th>
     </tr>
   </thead>
   <tbody>
