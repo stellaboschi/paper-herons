@@ -42,6 +42,7 @@ tags:
 ---
   
 *Translated and adapted into English in collaboration with Gemini — [see the authorship note for details](https://stellaboschi.io/#note-on-collaboration--authorship).*  
+*Header illustration: Tindhólmur island (Faroe Islands), generated in collaboration with Gemini.*
 
 ---
 
