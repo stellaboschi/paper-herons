@@ -1,6 +1,6 @@
 ---
 title: 'Waiting for nothing'
-subtitle: 'Automatic runs at dawn at the cliff edge of departure'
+subtitle: 'Automatic runs at dawn along the cliff edge of departure'
 date: 2026-12-07
 project: 'Paper Herons'
 language: 'en'
