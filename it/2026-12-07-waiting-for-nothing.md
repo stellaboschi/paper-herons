@@ -35,8 +35,10 @@ tags:
 ---  
   
 ### Spark & Ignition  
-* [*Pale, remote, faded shadow*](https://stellaboschi.io/paper-herons/it/2026-11-26-pale-shadow.html)  
+* [*Pale, remote, faded shadow*](https://stellaboschi.io/paper-herons/en/2026-11-26-pale-shadow.html)  
 * *Cold Blue Dawn*, *In the Shadows*, Kings of Leon, October 2, 2026
+
+### Thanks to:  
 * *Just Kids*, Patti Smith, January 19, 2010
   
 ---
