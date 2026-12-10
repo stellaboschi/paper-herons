@@ -6,7 +6,7 @@
 # Paper Herons | Aironi di carta
 
 ### Poems
-* [Tindhólmur](2026-12-07-waiting-for-nothing.md)
+* [Sul ciglio](2026-12-07-waiting-for-nothing.md)
 * [Pallida, remota, sbiadita ombra](2026-11-26-pale-shadow.md)
 
 ### Short Stories (in progress)
