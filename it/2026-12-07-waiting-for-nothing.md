@@ -11,7 +11,7 @@ tags:
   - clockwork
   - emerald
 ---
-# Tindhólmur Road | Walk the edge
+# Walk the edge
   
 <img src="../Assets/Gemini_Tindholmur_Faroe.jpg" alt="Stylized black-and-white ink illustration of Tindhólmur island in the Faroe Islands, with its vertical cliff edge above the sea and paper heron silhouettes flying over it.">
 
@@ -20,7 +20,7 @@ tags:
 <table>
   <thead>
     <tr>
-      <th>Tindhólmur</th>
+      <th>Sul ciglio</th>
       <th>Walk the edge</th>
     </tr>
   </thead>
