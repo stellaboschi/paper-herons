@@ -1,5 +1,5 @@
 ---
-title: 'Walke the edge or Tindhólmur Road'
+title: 'Walk the edge or Tindhólmur Road'
 subtitle: 'Automatic runs at dawn along the cliff edge of departure'
 date: 2026-12-07
 project: 'Paper Herons'
