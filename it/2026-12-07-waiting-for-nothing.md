@@ -20,7 +20,7 @@ tags:
 <table>
   <thead>
     <tr>
-      <th>Tindhólmur Road</th>
+      <th>Tindhólmur</th>
       <th>Walk the edge</th>
     </tr>
   </thead>
