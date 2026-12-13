@@ -77,7 +77,7 @@ pale, remote, faded shadow.
 ### A few more things  
 * [*Caleb Landry Jones Interview: Dracula: A Love Tale by Luc Besson*, Collider Interviews, You Tube](https://www.youtube.com/watch?v=e7uOvBtzKaI)
 * [*Interview with Luc Besson on Dracula: A Love Tale*, Staci Layne Wilson, February 3, 2026, Red River Horror](https://www.redriverhorror.com/2026/02/03/interview-with-luc-besson-on-dracula-a-love-tale/)
-* [*Dracula - Mix*, Stella Boschi, You Tube](https://youtube.com/playlist?list=PLCAh-IEM3mvU&si=wOLgxP987hnRPOrt)
+* [*Dracula - Mix*, You Tube](https://youtube.com/playlist?list=PLCAh-IEM3mvU&si=wOLgxP987hnRPOrt)
   
 ---
   
