@@ -3,7 +3,7 @@
 <img src="Assets/Header_Herons_EN3.png" alt="A flock of black origami herons over a white background, circling artlessly over the abyss." width="100%">
 </p>
  
-# Paper Herons | Aironi di carta
+# Aironi di carta | Paper Herons
 Paper herons circling artlessly over the abyss: Short stories and verse.  
 *Mind You: A paper heron never chooses its destination.*  
 
