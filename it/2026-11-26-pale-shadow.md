@@ -46,7 +46,7 @@ tags:
 * *Bram Stoker's Dracula*, Francis Ford Coppola, 1992  
 * *Dracula, Bram Stoker*, 1897  
 * (today) Fernando Pessoa, Franz Kafka, Beppe Fenoglio, Walter Benjamin, David Foster Wallace, Samuel Taylor Coleridge  
-* Confessions of a Mask, Yukio Mishima, 1949  
+* *Confessions of a Mask*, Yukio Mishima, 1949  
 * *Caribbean Blue*, Shepherd Moons, Enya, 1991  
 * *Golden Brown*, La Folie, The Stranglers, 1981  
 * *Love Story*, Mini World, Indila, 2014  
