@@ -87,6 +87,6 @@ A proposito del velo dipinto: in questo contesto, la mia interpretazione del "so
 
 [← Return to Paper Herons' Home - IT](index.md)  
 
-[← Return to Stella Boschi's Main Hub](https://stellaboschi.github.io/)
+[← Return to Stella Boschi's Main Hub](https://stellaboschi.io/)
 
 {% include footer.html %}
