@@ -40,8 +40,8 @@ For more on the technical ecosystem and collaborative framework across all proje
   
 ---
 
-[← Return to Paper Herons' Home](https://stellaboschi.github.io/paper-herons/)  
+[← Return to Paper Herons' Home](https://stellaboschi.io/paper-herons/)  
 
-[← Return to Stella Boschi's Main Hub](https://stellaboschi.github.io/)
+[← Return to Stella Boschi's Main Hub](https://stellaboschi.io/)
 
 {% include footer.html %}
