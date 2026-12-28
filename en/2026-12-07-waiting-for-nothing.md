@@ -39,6 +39,6 @@ I breathe slowly on the edge of the road<br>as the pickup glides along the lane.
 
 [← Return to Paper Herons' Home - EN](index.md)  
 
-[← Return to Stella Boschi's Main Hub](https://stellaboschi.github.io/)
+[← Return to Stella Boschi's Main Hub](https://stellaboschi.io/)
 
 {% include footer.html %}
