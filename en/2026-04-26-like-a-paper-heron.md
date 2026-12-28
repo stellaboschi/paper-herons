@@ -92,6 +92,6 @@ As for the painted veil: in this context, my interpretation of "lifting that vei
 
 [← Return to Paper Herons' Home - EN](index.md)  
 
-[← Return to Stella Boschi's Main Hub](https://stellaboschi.github.io/)
+[← Return to Stella Boschi's Main Hub](https://stellaboschi.io/)
 
 {% include footer.html %}
